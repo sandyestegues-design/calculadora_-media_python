@@ -1,2 +1,14 @@
 # calculadora_-media_python
-Desevolvimento de script para cálculo de média acadêmica/ Uso de variáveis, operadores e formação de saída/Implementação de lógica condicional(aprovado/reprovado) 
+## Sobre o projeto
+esse ptojeto calcula a média de notas 
+
+## Como executar
+Digite no terminal:
+Python app.py
+## Demonstração 
+![print](captura.png)
+
+## Aprendizados
+-Entrada de dados
+-Cálculos em Python
+-Uso do Github
